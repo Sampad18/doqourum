@@ -33,7 +33,6 @@ Doqourum is a launch-ready AI product that transforms how people discover and pa
 ## 🚀 Getting Started
 
 ```bash
-cd app
 npm install
 npm run dev
 ```
@@ -217,7 +216,6 @@ src/
 
 2. **Install dependencies**
    ```bash
-   cd app
    npm install
    ```
 
@@ -232,7 +230,6 @@ src/
 ### Manual Deployment
 
 ```bash
-cd app
 npm run build
 npm start
 ```
