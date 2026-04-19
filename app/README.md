@@ -205,4 +205,42 @@ src/
 
 ---
 
+## 🚀 Deployment
+
+### Deploy to Vercel
+
+1. **Fork or clone the repository**
+   ```bash
+   git clone https://github.com/Sampad18/doqourum.git
+   cd doqourum
+   ```
+
+2. **Install dependencies**
+   ```bash
+   cd app
+   npm install
+   ```
+
+3. **Deploy to Vercel**
+   - Push your code to GitHub
+   - Go to [vercel.com](https://vercel.com) and sign in
+   - Click "Add New Project"
+   - Import your GitHub repository
+   - Vercel will automatically detect Next.js and configure settings
+   - Click "Deploy"
+
+### Manual Deployment
+
+```bash
+cd app
+npm run build
+npm start
+```
+
+### Environment Variables
+
+No environment variables are required for the demo version. The app runs entirely client-side with simulated data.
+
+---
+
 **Doqourum** — *A recommendation engine for human connection.*
